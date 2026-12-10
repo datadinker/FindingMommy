@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finding Mommy Support</title>
+</head>
+<body>
+  <main>
+    <h1>Finding Mommy Support</h1>
+    <p>Finding Mommy is an offline, read-aloud storybook for iPhone and iPad.</p>
+
+    <h2>Getting started</h2>
+    <p>Tap Begin, pick a toy, and choose a path. To skip to the
+      kitchen reunion, tap Cooper. To return to the cover, tap End.</p>
+
+    <h2>Need help?</h2>
+    <p>Email <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a>.
+      If something isn't working, tell us your device model and what
+      happened. Please do not include a child's personal information.</p>
+
+    <p><a href="privacy.html">Finding Mommy Privacy Policy</a></p>
+  </main>
+</body>
+</html>
